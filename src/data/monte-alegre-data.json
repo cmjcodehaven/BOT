@@ -1,0 +1,340 @@
+{
+  "company": {
+    "name": "Corretora e Imobiliária Monte Alegre",
+    "founded": "1985",
+    "description": "Fundada em 1985, a Monte Alegre é orgulhosamente reconhecida como uma das maiores e mais admiradas imobiliárias full service do Sul de Minas. Abrangendo uma grande atuação nos segmentos primário e secundário, como imóveis em lançamento ou em construção e imóveis prontos, novos e usados, executando o trabalho com desempenho do mesmo modo nas áreas de consultoria, locação e administração de patrimônios.",
+    "mission": "realizar o seu sonho de adquirir um imóvel !",
+    "logo": "https://corretoramontealegre.com.br/assets/img/logo.png"
+  },
+  "contact": {
+    "phone": "(35) 3291-4147",
+    "whatsapp": "(35) 9 8409-3108",
+    "email": "contato@corretoramontealegre.com.br",
+    "website": "https://corretoramontealegre.com.br"
+  },
+  "address": {
+    "street": "Rua Pres. Artur Bernardes, 1047",
+    "neighborhood": "Parque das Nações",
+    "city": "Alfenas",
+    "state": "MG",
+    "zipcode": "37130-067",
+    "google_maps": "https://www.google.com.br/maps/dir/Current+Location/R.+Pres.+Artur+Bernardes,+1047+-+Parque+das+Nacoes,+Alfenas+-+MG,+37130-000/@-21.4254443,-45.9500409,17z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x94b5f433c6140beb:0xbc2ca390b524e1!2m2!1d-45.9470205!2d-21.4245173!1m5!1m1!1s0x94b5f5aefa4d2615:0xd042aa43c8df16ac!2m2!1d-45.9487207!2d-21.4262022"
+  },
+  "social_links": {
+    "facebook": "https://www.facebook.com/corretoramontealegre.alfenas",
+    "instagram": "https://www.instagram.com/corretoramontealegre/",
+    "youtube": "https://www.youtube.com/channel/UCFGtwIFkbPEQ_dNBNJWNQrA?view_as=subscriber",
+    "linkedin": "https://www.linkedin.com/company/monte-alegre"
+  },
+  "navigation": {
+    "main_menu": [
+      {
+        "name": "Comprar",
+        "url": "https://corretoramontealegre.com.br/venda.asp",
+        "icon": "🏠"
+      },
+      {
+        "name": "Alugar",
+        "url": "https://corretoramontealegre.com.br/locacao.asp",
+        "icon": "🏘️"
+      },
+      {
+        "name": "Lançamentos",
+        "url": "https://corretoramontealegre.com.br/lancamentos.asp",
+        "icon": "🏗️"
+      },
+      {
+        "name": "Quem Somos",
+        "url": "https://corretoramontealegre.com.br/quem-somos.asp",
+        "icon": "ℹ️"
+      },
+      {
+        "name": "Administração de Bens",
+        "url": "https://corretoramontealegre.com.br/administracao-bens.asp",
+        "icon": "⚙️"
+      },
+      {
+        "name": "Contato",
+        "url": "https://corretoramontealegre.com.br/contato.asp",
+        "icon": "📞"
+      },
+      {
+        "name": "Documentos",
+        "url": "https://corretoramontealegre.com.br/documentacao.asp",
+        "icon": "🧾"
+      },
+      {
+        "name": "Indicadores",
+        "url": "https://corretoramontealegre.com.br/indicadores.asp",
+        "icon": "🧠"
+      },
+      {
+        "name": "Notícias",
+        "url": "https://corretoramontealegre.com.br/blog.asp",
+        "icon": "📰"
+      },
+      {
+        "name": "Trabalhe Conosco",
+        "action": "modal",
+        "icon": "🧑‍💼"
+      },
+      {
+        "name": "Anuncie seu Imóvel",
+        "action": "modal",
+        "icon": "🏷️"
+      },
+      {
+        "name": "Buscar por Código",
+        "action": "modal",
+        "icon": "🔎"
+      }
+    ]
+  },
+  "services": [
+    {
+      "name": "Venda de Imóveis",
+      "description": "Imóveis prontos, novos e usados para venda",
+      "url": "https://corretoramontealegre.com.br/venda.asp"
+    },
+    {
+      "name": "Locação de Imóveis",
+      "description": "Imóveis para aluguel",
+      "url": "https://corretoramontealegre.com.br/locacao.asp"
+    },
+    {
+      "name": "Lançamentos",
+      "description": "Imóveis em lançamento ou em construção",
+      "url": "https://corretoramontealegre.com.br/lancamentos.asp"
+    },
+    {
+      "name": "Administração de Bens",
+      "description": "Avaliação, vistoria e restauração de imóveis",
+      "url": "https://corretoramontealegre.com.br/administracao-bens.asp"
+    },
+    {
+      "name": "Consultoria Imobiliária",
+      "description": "Assessoria completa para compra e venda"
+    }
+  ],
+  "forms": {
+    "anuncie_seu_imovel": {
+      "title": "Anuncie seu Imóvel",
+      "description": "Envie-nos os dados abaixo que entraremos em contato!",
+      "action": "https://corretoramontealegre.com.br/envia_email_anuncie.asp?act=enviaemail",
+      "method": "POST",
+      "fields": [
+        {
+          "name": "nome",
+          "label": "Nome",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "telefone",
+          "label": "Telefone",
+          "type": "tel",
+          "required": true,
+          "maxlength": 15
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "obs",
+          "label": "Dados do Imóvel",
+          "type": "textarea",
+          "required": false,
+          "rows": 5
+        }
+      ]
+    },
+    "trabalhe_conosco": {
+      "title": "Trabalhe Conosco",
+      "action": "https://corretoramontealegre.com.br/envia_email.asp?act=enviaemail",
+      "method": "POST",
+      "enctype": "multipart/form-data",
+      "fields": [
+        {
+          "name": "nome",
+          "label": "Nome",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "file",
+          "label": "Arquivo (CV)",
+          "type": "file",
+          "required": false
+        },
+        {
+          "name": "obs",
+          "label": "Comentário",
+          "type": "textarea",
+          "required": false,
+          "rows": 5
+        }
+      ]
+    },
+    "busca_por_codigo": {
+      "title": "Informe o Código do Imóvel",
+      "action": "https://corretoramontealegre.com.br/imoveis_detalhes.asp",
+      "method": "GET",
+      "fields": [
+        {
+          "name": "idimovel",
+          "label": "Código",
+          "type": "number",
+          "required": true,
+          "min": 1
+        }
+      ]
+    }
+  },
+  "filters": {
+    "cidades": [
+      "ALFENAS",
+      "FAMA",
+      "VARGINHA",
+      "POÇOS DE CALDAS"
+    ],
+    "tipos": [
+      "APARTAMENTO",
+      "CASA",
+      "PONTO COMERCIAL",
+      "SITIOS/ CHACARAS",
+      "TERRENO",
+      "BARRACAO",
+      "PREMIUM",
+      "Apartamento Duplex"
+    ],
+    "bairros_exemplo": [
+      "CENTRO",
+      "JARDIM VISTA ALEGRE",
+      "JARDIM AEROPORTO",
+      "JARDIM AEROPORTO II",
+      "JARDIM ALVORADA",
+      "JARDIM AMERICA",
+      "JARDIM BOA ESPERANCA",
+      "JARDIM DA COLINA",
+      "JARDIM ELITE",
+      "JARDIM ITAPARICA",
+      "JARDIM NOVA AMERICA",
+      "JARDIM OLIMPIA",
+      "JARDIM PANORAMA",
+      "VILA TEIXEIRA",
+      "FAMA",
+      "RESIDENCIAL FLORESTA",
+      "GASPAR LOPES"
+    ],
+    "faixa_valores_venda": [
+      "R$ 0,00",
+      "R$ 60.000,00",
+      "R$ 80.000,00",
+      "R$ 85.000,00",
+      "R$ 100.000,00",
+      "R$ 110.000,00",
+      "R$ 125.000,00",
+      "R$ 130.000,00",
+      "R$ 150.000,00",
+      "R$ 170.000,00",
+      "R$ 180.000,00",
+      "R$ 210.000,00",
+      "R$ 220.000,00",
+      "R$ 225.000,00",
+      "R$ 230.000,00",
+      "R$ 240.000,00",
+      "R$ 250.000,00",
+      "R$ 260.000,00",
+      "R$ 270.000,00"
+    ],
+    "faixa_valores_locacao": [
+      "R$ 0,00",
+      "R$ 500,00",
+      "R$ 800,00",
+      "R$ 1.000,00",
+      "R$ 1.200,00",
+      "R$ 1.500,00",
+      "R$ 1.800,00",
+      "R$ 2.000,00",
+      "R$ 2.500,00",
+      "R$ 3.000,00",
+      "R$ 3.500,00",
+      "R$ 4.000,00",
+      "R$ 5.000,00"
+    ]
+  },
+  "imoveis_exemplo": [
+    {
+      "codigo": "1369",
+      "bairro": "JARDIM AMERICA",
+      "preco": "R$ 350.000,00",
+      "tipo": "VENDA",
+      "thumb": "https://corretoramontealegre.com.br/assets/img/imoveis/2707da61-4b48-479e-b7a3-cf82408081c3.jpg",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1369"
+    },
+    {
+      "codigo": "1368",
+      "bairro": "CENTRO",
+      "preco": "R$ 3.500,00",
+      "tipo": "LOCAÇÃO",
+      "thumb": "https://corretoramontealegre.com.br/assets/img/imoveis/48f63b7f-3282-441f-bbcb-2470ec2abef6.jpg",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1368"
+    },
+    {
+      "codigo": "1367",
+      "bairro": "CENTRO",
+      "preco": "R$ 2.400,00",
+      "tipo": "LOCAÇÃO",
+      "thumb": "https://corretoramontealegre.com.br/assets/img/imoveis/509433029_122205139094114481_5984331126760196846_n.jpg",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1367"
+    },
+    {
+      "codigo": "1100",
+      "bairro": "FAMA",
+      "preco": "R$ 180.000,00",
+      "tipo": "VENDA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1100"
+    },
+    {
+      "codigo": "686",
+      "bairro": "VILA TEIXEIRA",
+      "preco": "R$ 150.000,00",
+      "tipo": "VENDA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=686"
+    },
+    {
+      "codigo": "679",
+      "bairro": "CENTRO",
+      "preco": "R$ 200.000,00",
+      "tipo": "VENDA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=679"
+    },
+    {
+      "codigo": "1276",
+      "bairro": "RESIDENCIAL FLORESTA",
+      "preco": "R$ 300.000,00",
+      "tipo": "VENDA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1276"
+    },
+    {
+      "codigo": "1252",
+      "bairro": "GASPAR LOPES",
+      "preco": "R$ 250.000,00",
+      "tipo": "VENDA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1252"
+    }
+  ],
+  "textos_institucionais": {
+    "quem_somos": "Fundada em 1985, a Monte Alegre é orgulhosamente reconhecida como uma das maiores e mais admiradas imobiliárias full service do Sul de Minas. Abrangendo uma grande atuação nos segmentos primário e secundário, como imóveis em lançamento ou em construção e imóveis prontos, novos e usados, executando o trabalho com desempenho do mesmo modo nas áreas de consultoria, locação e administração de patrimônios. Sua trajetória é marcada pela originalidade, comprometimento e inovação da maneira que são tratados cada cliente e cada negócio, trazendo a filosofia de que cada colaborador é co-responsável direto pelo sucesso do grupo.\n\nEm evolução constante, a completa e moderna assessoria imobiliária da Monte Alegre, conduz junto com a experiência, a aptidão de interpretar de maneira clara e objetiva os desejos e necessidades do cliente, fazendo jus a missão que nos instiga aprazer: \"realizar o seu sonho de adquirir um imóvel !\"",
+    "administracao_bens": "Há mais de 30 anos atuando no mercado imobiliário do Sudeste brasileiro, a Monte Alegre conta hoje com uma ampla equipe especializada nos setores de avaliação, vistoria e restauração de imóveis, criando uma nova e íntegra plataforma para administração de bens. Visando sempre aprimoramentos na parceria e no bem estar dos amigos clientes, faz com que a confiança seja garantida tornando o que parecia ser complexo, mais simples do que parece.\n\nEstamos totalmente dispostos e ansiosos para administrar também o seu patrimônio, venha tomar um café conosco para saber mais sobre nosso exclusivo serviço ou cadastre o seu imóvel agora mesmo e o resto deixa com a gente !"
+  }
+}

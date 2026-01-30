@@ -1,0 +1,487 @@
+{
+  "company": {
+    "name": "Corretora e Imobiliária Monte Alegre",
+    "founded": "1985",
+    "description": "Fundada em 1985, a Monte Alegre é orgulhosamente reconhecida como uma das maiores e mais admiradas imobiliárias full service do Sul de Minas. Abrangendo uma grande atuação nos segmentos primário e secundário, como imóveis em lançamento ou em construção e imóveis prontos, novos e usados, executando o trabalho com desempenho do mesmo modo nas áreas de consultoria, locação e administração de patrimônios.",
+    "mission": "realizar o seu sonho de adquirir um imóvel!",
+    "logo": "https://corretoramontealegre.com.br/assets/img/logo.png"
+  },
+  "contact": {
+    "phone": "(35) 3291-4147",
+    "whatsapp": "(35) 9 8409-3108",
+    "email": "contato@corretoramontealegre.com.br",
+    "website": "https://corretoramontealegre.com.br"
+  },
+  "address": {
+    "street": "Rua Pres. Artur Bernardes, 1047",
+    "neighborhood": "Parque das Nações",
+    "city": "Alfenas",
+    "state": "MG",
+    "zipcode": "37130-067",
+    "google_maps": "https://www.google.com.br/maps/dir/Current+Location/R.+Pres.+Artur+Bernardes,+1047+-+Parque+das+Nacoes,+Alfenas+-+MG,+37130-000/@-21.4254443,-45.9500409,17z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x94b5f433c6140beb:0xbc2ca390b524e1!2m2!1d-45.9470205!2d-21.4245173!1m5!1m1!1s0x94b5f5aefa4d2615:0xd042aa43c8df16ac!2m2!1d-45.9487207!2d-21.4262022"
+  },
+  "social_links": {
+    "facebook": "https://www.facebook.com/corretoramontealegre.alfenas",
+    "instagram": "https://www.instagram.com/corretoramontealegre/",
+    "youtube": "https://www.youtube.com/channel/UCFGtwIFkbPEQ_dNBNJWNQrA?view_as=subscriber",
+    "linkedin": "https://www.linkedin.com/company/monte-alegre"
+  },
+  "navigation": {
+    "main_menu": [
+      {
+        "name": "Comprar",
+        "url": "https://corretoramontealegre.com.br/venda.asp",
+        "icon": "🏠"
+      },
+      {
+        "name": "Alugar",
+        "url": "https://corretoramontealegre.com.br/locacao.asp",
+        "icon": "🏘️"
+      },
+      {
+        "name": "Lançamentos",
+        "url": "https://corretoramontealegre.com.br/lancamentos.asp",
+        "icon": "🏗️"
+      },
+      {
+        "name": "Quem Somos",
+        "url": "https://corretoramontealegre.com.br/quem-somos.asp",
+        "icon": "ℹ️"
+      },
+      {
+        "name": "Administração de Bens",
+        "url": "https://corretoramontealegre.com.br/administracao-bens.asp",
+        "icon": "⚙️"
+      },
+      {
+        "name": "Contato",
+        "url": "https://corretoramontealegre.com.br/contato.asp",
+        "icon": "📞"
+      },
+      {
+        "name": "Documentos",
+        "url": "https://corretoramontealegre.com.br/documentacao.asp",
+        "icon": "🧾"
+      },
+      {
+        "name": "Indicadores",
+        "url": "https://corretoramontealegre.com.br/indicadores.asp",
+        "icon": "🧠"
+      },
+      {
+        "name": "Notícias",
+        "url": "https://corretoramontealegre.com.br/blog.asp",
+        "icon": "📰"
+      },
+      {
+        "name": "Anuncie seu Imóvel",
+        "action": "modal",
+        "icon": "🏷️"
+      },
+      {
+        "name": "Buscar por Código",
+        "action": "modal",
+        "icon": "🔎"
+      }
+    ]
+  },
+  "services": [
+    {
+      "name": "Venda de Imóveis",
+      "description": "Imóveis prontos, novos e usados para venda",
+      "url": "https://corretoramontealegre.com.br/venda.asp"
+    },
+    {
+      "name": "Locação de Imóveis",
+      "description": "Imóveis para aluguel",
+      "url": "https://corretoramontealegre.com.br/locacao.asp"
+    },
+    {
+      "name": "Lançamentos",
+      "description": "Imóveis em lançamento ou em construção",
+      "url": "https://corretoramontealegre.com.br/lancamentos.asp"
+    },
+    {
+      "name": "Administração de Bens",
+      "description": "Avaliação, vistoria e restauração de imóveis",
+      "url": "https://corretoramontealegre.com.br/administracao-bens.asp"
+    },
+    {
+      "name": "Consultoria Imobiliária",
+      "description": "Assessoria completa para compra e venda"
+    }
+  ],
+  "forms": {
+    "anuncie_seu_imovel": {
+      "title": "Anuncie seu Imóvel",
+      "description": "Envie-nos os dados abaixo que entraremos em contato!",
+      "action": "https://corretoramontealegre.com.br/envia_email_anuncie.asp?act=enviaemail",
+      "method": "POST",
+      "fields": [
+        {
+          "name": "nome",
+          "label": "Nome",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "telefone",
+          "label": "Telefone",
+          "type": "tel",
+          "required": true,
+          "maxlength": 15
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "obs",
+          "label": "Dados do Imóvel",
+          "type": "textarea",
+          "required": false,
+          "rows": 5
+        }
+      ]
+    },
+    "busca_por_codigo": {
+      "title": "Informe o Código do Imóvel",
+      "action": "https://corretoramontealegre.com.br/imoveis_detalhes.asp",
+      "method": "GET",
+      "fields": [
+        {
+          "name": "idimovel",
+          "label": "Código",
+          "type": "number",
+          "required": true,
+          "min": 1
+        }
+      ]
+    }
+  },
+  "filters": {
+    "cidades": [
+      "ALFENAS",
+      "FAMA",
+      "VARGINHA",
+      "POÇOS DE CALDAS"
+    ],
+    "tipos": [
+      "APARTAMENTO",
+      "CASA",
+      "PONTO COMERCIAL",
+      "SITIOS/ CHACARAS",
+      "TERRENO",
+      "BARRACAO",
+      "PREMIUM",
+      "Apartamento Duplex"
+    ],
+    "bairros": [
+      "CENTRO",
+      "FAMA",
+      "VILA TEIXEIRA",
+      "RESIDENCIAL FLORESTA",
+      "GASPAR LOPES",
+      "ALTO DO AEROPORTO",
+      "JARDIM AEROPORTO",
+      "JARDIM AMERICA",
+      "Mont Blanc Residence",
+      "Loteamento Trevo",
+      "VILA BETANIA",
+      "Mont Serrat"
+    ],
+    "faixa_valores_venda": [],
+    "faixa_valores_locacao": []
+  },
+  "imoveis_venda": [
+    {
+      "codigo": "1100",
+      "bairro": "FAMA",
+      "preco": "R$ 4.800.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1100"
+    },
+    {
+      "codigo": "686",
+      "bairro": "VILA TEIXEIRA",
+      "preco": "R$ 3.000.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=686"
+    },
+    {
+      "codigo": "679",
+      "bairro": "CENTRO",
+      "preco": "R$ 2.550.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=679"
+    },
+    {
+      "codigo": "1276",
+      "bairro": "RESIDENCIAL FLORESTA",
+      "preco": "R$ 2.500.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1276"
+    },
+    {
+      "codigo": "1252",
+      "bairro": "GASPAR LOPES",
+      "preco": "R$ 2.500.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1252"
+    },
+    {
+      "codigo": "495",
+      "bairro": "CENTRO",
+      "preco": "R$ 2.200.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=495"
+    },
+    {
+      "codigo": "286",
+      "bairro": "CENTRO",
+      "preco": "R$ 1.800.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=286"
+    },
+    {
+      "codigo": "1313",
+      "bairro": "VILA TEIXEIRA",
+      "preco": "R$ 1.500.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1313"
+    },
+    {
+      "codigo": "1215",
+      "bairro": "CENTRO",
+      "preco": "R$ 1.200.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1215"
+    },
+    {
+      "codigo": "262",
+      "bairro": "CENTRO",
+      "preco": "R$ 1.000.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=262"
+    },
+    {
+      "codigo": "1070",
+      "bairro": "CENTRO",
+      "preco": "R$ 800.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1070"
+    },
+    {
+      "codigo": "1278",
+      "bairro": "Mont Blanc Residence",
+      "preco": "R$ 600.000,00",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1278"
+    },
+    {
+      "codigo": "993",
+      "bairro": "JARDIM AEROPORTO",
+      "preco": "R$ 500.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=993"
+    },
+    {
+      "codigo": "1160",
+      "bairro": "CENTRO",
+      "preco": "R$ 400.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1160"
+    },
+    {
+      "codigo": "776",
+      "bairro": "ALTO DO AEROPORTO",
+      "preco": "R$ 350.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=776"
+    },
+    {
+      "codigo": "1344",
+      "bairro": "CENTRO",
+      "preco": "R$ 300.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1344"
+    },
+    {
+      "codigo": "1159",
+      "bairro": "RESIDENCIAL FLORESTA",
+      "preco": "R$ 250.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1159"
+    },
+    {
+      "codigo": "497",
+      "bairro": "CENTRO",
+      "preco": "R$ 200.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=497"
+    },
+    {
+      "codigo": "1148",
+      "bairro": "CENTRO",
+      "preco": "R$ 150.000,00",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1148"
+    },
+    {
+      "codigo": "1369",
+      "bairro": "JARDIM AMERICA",
+      "preco": "R$ 350.000,00",
+      "tipo": "APARTAMENTO",
+      "thumb": "https://corretoramontealegre.com.br/assets/img/imoveis/2707da61-4b48-479e-b7a3-cf82408081c3.jpg",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1369"
+    }
+  ],
+  "imoveis_locacao": [
+    {
+      "codigo": "1284",
+      "bairro": "Loteamento Trevo",
+      "preco": "R$ 15.000,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1284"
+    },
+    {
+      "codigo": "1291",
+      "bairro": "CENTRO",
+      "preco": "R$ 9.000,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1291"
+    },
+    {
+      "codigo": "1334",
+      "bairro": "VILA TEIXEIRA",
+      "preco": "R$ 5.500,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1334"
+    },
+    {
+      "codigo": "1131",
+      "bairro": "CENTRO",
+      "preco": "R$ 4.500,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1131"
+    },
+    {
+      "codigo": "866",
+      "bairro": "CENTRO",
+      "preco": "R$ 3.500,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=866"
+    },
+    {
+      "codigo": "1361",
+      "bairro": "CENTRO",
+      "preco": "R$ 3.200,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1361"
+    },
+    {
+      "codigo": "1261",
+      "bairro": "CENTRO",
+      "preco": "R$ 2.800,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1261"
+    },
+    {
+      "codigo": "1368",
+      "bairro": "CENTRO",
+      "preco": "R$ 3.500,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1368"
+    },
+    {
+      "codigo": "1032",
+      "bairro": "CENTRO",
+      "preco": "R$ 2.500,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1032"
+    },
+    {
+      "codigo": "1107",
+      "bairro": "VILA BETANIA",
+      "preco": "R$ 2.200,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1107"
+    },
+    {
+      "codigo": "1326",
+      "bairro": "CENTRO",
+      "preco": "R$ 2.000,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1326"
+    },
+    {
+      "codigo": "1256",
+      "bairro": "Mont Serrat",
+      "preco": "R$ 1.800,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1256"
+    },
+    {
+      "codigo": "1367",
+      "bairro": "CENTRO",
+      "preco": "R$ 2.400,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1367"
+    },
+    {
+      "codigo": "1092",
+      "bairro": "CENTRO",
+      "preco": "R$ 1.600,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1092"
+    },
+    {
+      "codigo": "1317",
+      "bairro": "CENTRO",
+      "preco": "R$ 1.400,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1317"
+    },
+    {
+      "codigo": "1360",
+      "bairro": "CENTRO",
+      "preco": "R$ 1.200,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1360"
+    },
+    {
+      "codigo": "1365",
+      "bairro": "CENTRO",
+      "preco": "R$ 1.000,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1365"
+    },
+    {
+      "codigo": "589",
+      "bairro": "JARDIM AEROPORTO",
+      "preco": "R$ 800,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=589"
+    },
+    {
+      "codigo": "1356",
+      "bairro": "CENTRO",
+      "preco": "R$ 600,00/mês",
+      "tipo": "APARTAMENTO",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1356"
+    },
+    {
+      "codigo": "1200",
+      "bairro": "CENTRO",
+      "preco": "R$ 500,00/mês",
+      "tipo": "CASA",
+      "link": "https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1200"
+    }
+  ],
+  "textos_institucionais": {
+    "quem_somos": "Fundada em 1985, a Monte Alegre é orgulhosamente reconhecida como uma das maiores e mais admiradas imobiliárias full service do Sul de Minas. Abrangendo uma grande atuação nos segmentos primário e secundário, como imóveis em lançamento ou em construção e imóveis prontos, novos e usados, executando o trabalho com desempenho do mesmo modo nas áreas de consultoria, locação e administração de patrimônios. Sua trajetória é marcada pela originalidade, comprometimento e inovação da maneira que são tratados cada cliente e cada negócio, trazendo a filosofia de que cada colaborador é co-responsável direto pelo sucesso do grupo.\n\nEm evolução constante, a completa e moderna assessoria imobiliária da Monte Alegre, conduz junto com a experiência, a aptidão de interpretar de maneira clara e objetiva os desejos e necessidades do cliente, fazendo jus a missão que nos instiga aprazer: \"realizar o seu sonho de adquirir um imóvel !\"",
+    "administracao_bens": "Há mais de 30 anos atuando no mercado imobiliário do Sudeste brasileiro, a Monte Alegre conta hoje com uma ampla equipe especializada nos setores de avaliação, vistoria e restauração de imóveis, criando uma nova e íntegra plataforma para administração de bens. Visando sempre aprimoramentos na parceria e no bem estar dos amigos clientes, faz com que a confiança seja garantida tornando o que parecia ser complexo, mais simples do que parece.\n\nEstamos totalmente dispostos e ansiosos para administrar também o seu patrimônio, venha tomar um café conosco para saber mais sobre nosso exclusivo serviço ou cadastre o seu imóvel agora mesmo e o resto deixa com a gente !"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "company": {
+    "name": "Corretora e Imobiliária Monte Alegre"
+  },
+  "contact": {
+    "phone_display": "(35) 3291-4147",
+    "email_display": "contato@corretoramontealegre.com.br"
+  },
+  "address": {
+    "street": "Rua Presidente Artur Bernardes, 1047",
+    "neighborhood": "Parque das Nações",
+    "city": "Alfenas",
+    "state": "MG",
+    "postcode": "37130-000",
+    "google_maps_link": "https://www.google.com.br/maps/dir/Current+Location/R.+Pres.+Artur+Bernardes,+1047+-+Parque+das+Nacoes,+Alfenas+-+MG,+37130-000/"
+  },
+  "social_links": {
+    "facebook": "https://www.facebook.com/corretoramontealegre.alfenas",
+    "instagram": "https://www.instagram.com/corretoramontealegre/",
+    "youtube": "https://www.youtube.com/channel/UCFGtwIFkbPEQ_dNBNJWNQrA?view_as=subscriber",
+    "linkedin": "https://www.linkedin.com/company/monte-alegre"
+  },
+  "services": [
+    "Comprar","Alugar","Lançamentos","Administração de Bens",
+    "Anuncie seu Imóvel","Trabalhe Conosco","Documentos Necessários","Indicadores","Notícias","Fale Conosco","Quem Somos"
+  ],
+  "forms": {
+    "anuncie": {
+      "action": "https://corretoramontealegre.com.br/envia_email_anuncie.asp?act=enviaemail",
+      "method": "POST",
+      "fields": [
+        {"name":"nome","type":"text","required":true},
+        {"name":"telefone","type":"tel","required":true,"maxlength":15},
+        {"name":"email","type":"email","required":true},
+        {"name":"obs","type":"textarea","required":false}
+      ]
+    },
+    "busca_codigo": {
+      "action": "https://corretoramontealegre.com.br/imoveis_detalhes.asp",
+      "method": "GET",
+      "param": "idimovel"
+    }
+  },
+  "imoveis_exemplo": [
+    {
+      "titulo":"CASA FAMA - ALTO PADRÃO",
+      "codigo":1100,
+      "preco":"R$ 4.800.000,00",
+      "preco_aluguel":"R$ 15.000,00/mês",
+      "detalhe":"5 quartos • 6 banheiros • 1038,82 m² • 4 vagas",
+      "tipo":"CASA",
+      "bairro":"FAMA",
+      "cidade":"ALFENAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1100"
+    },
+    {
+      "titulo":"APARTAMENTO CENTRO",
+      "codigo":679,
+      "preco":"R$ 2.550.000,00",
+      "preco_aluguel":"R$ 8.500,00/mês",
+      "detalhe":"7 quartos • 4 banheiros • 242 m² • 1 vaga",
+      "tipo":"APARTAMENTO",
+      "bairro":"CENTRO",
+      "cidade":"ALFENAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=679"
+    },
+    {
+      "titulo":"CASA RESIDENCIAL FLORESTA",
+      "codigo":1276,
+      "preco":"R$ 2.500.000,00",
+      "preco_aluguel":"R$ 7.500,00/mês",
+      "detalhe":"3 quartos • 4 banheiros • 2 vagas",
+      "tipo":"CASA",
+      "bairro":"RESIDENCIAL FLORESTA",
+      "cidade":"ALFENAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1276"
+    },
+    {
+      "titulo":"CASA CENTRO - 3 QUARTOS",
+      "codigo":1501,
+      "preco":"R$ 450.000,00",
+      "preco_aluguel":"R$ 1.800,00/mês",
+      "detalhe":"3 quartos • 2 banheiros • 120 m² • 2 vagas",
+      "tipo":"CASA",
+      "bairro":"CENTRO",
+      "cidade":"ALFENAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1501"
+    },
+    {
+      "titulo":"APARTAMENTO FAMA - 2 QUARTOS",
+      "codigo":1502,
+      "preco":"R$ 320.000,00",
+      "preco_aluguel":"R$ 1.200,00/mês",
+      "detalhe":"2 quartos • 2 banheiros • 85 m² • 1 vaga",
+      "tipo":"APARTAMENTO",
+      "bairro":"FAMA",
+      "cidade":"ALFENAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1502"
+    },
+    {
+      "titulo":"CASA VARGINHA - 4 QUARTOS",
+      "codigo":1503,
+      "preco":"R$ 680.000,00",
+      "preco_aluguel":"R$ 2.200,00/mês",
+      "detalhe":"4 quartos • 3 banheiros • 180 m² • 2 vagas",
+      "tipo":"CASA",
+      "bairro":"CENTRO",
+      "cidade":"VARGINHA",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1503"
+    },
+    {
+      "titulo":"APARTAMENTO POÇOS DE CALDAS",
+      "codigo":1504,
+      "preco":"R$ 580.000,00",
+      "preco_aluguel":"R$ 2.000,00/mês",
+      "detalhe":"3 quartos • 2 banheiros • 110 m² • 1 vaga",
+      "tipo":"APARTAMENTO",
+      "bairro":"CENTRO",
+      "cidade":"POÇOS DE CALDAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1504"
+    },
+    {
+      "titulo":"TERRENO FAMA - 500m²",
+      "codigo":1505,
+      "preco":"R$ 180.000,00",
+      "preco_aluguel":"R$ 800,00/mês",
+      "detalhe":"Terreno • 500 m² • Área residencial",
+      "tipo":"TERRENO",
+      "bairro":"FAMA",
+      "cidade":"ALFENAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1505"
+    },
+    {
+      "titulo":"SÍTIO NOVA FAMA - 5 HECTARES",
+      "codigo":1506,
+      "preco":"R$ 1.200.000,00",
+      "preco_aluguel":"R$ 4.500,00/mês",
+      "detalhe":"Sítio • 5 hectares • Casa • Área de lazer",
+      "tipo":"SÍTIO",
+      "bairro":"NOVA FAMA",
+      "cidade":"ALFENAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1506"
+    },
+    {
+      "titulo":"PONTO COMERCIAL CENTRO",
+      "codigo":1507,
+      "preco":"R$ 850.000,00",
+      "preco_aluguel":"R$ 3.500,00/mês",
+      "detalhe":"Ponto comercial • 200 m² • 2 banheiros • 4 vagas",
+      "tipo":"PONTO COMERCIAL",
+      "bairro":"CENTRO",
+      "cidade":"ALFENAS",
+      "href":"https://corretoramontealegre.com.br/imoveis_detalhes.asp?idimovel=1507"
+    }
+  ],
+  "filtros": {
+    "cidades": ["ALFENAS","FAMA","VARGINHA","POÇOS DE CALDAS"],
+    "bairros": ["CENTRO","FAMA","RESIDENCIAL FLORESTA","NOVA FAMA","PARQUE DAS NAÇÕES","SANTA CLARA","SÃO JOSÉ","VILA FORMOSA","JARDIM AMÉRICA","SANTA RITA"],
+    "tipos": ["APARTAMENTO","CASA","PONTO COMERCIAL","SITIOS/ CHACARAS","TERRENO","BARRACAO","PREMIUM","Apartamento Duplex"],
+    "faixas_preco_venda": ["R$ 60.000,00","R$ 80.000,00","R$ 100.000,00","R$ 150.000,00","R$ 300.000,00","R$ 500.000,00","R$ 1.000.000,00","R$ 4.800.000,00"],
+    "faixas_preco_aluguel": ["R$ 650,00","R$ 800,00","R$ 1.000,00","R$ 1.500,00","R$ 2.000,00","R$ 3.500,00","R$ 9.000,00","R$ 15.000,00"]
+  }
+}
+
